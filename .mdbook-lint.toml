@@ -1,0 +1,8 @@
+[output]
+format = "human"
+
+[rules]
+MD013 = false # Reference tables and paired examples can be long.
+MD033 = false # Allow small amounts of intentional HTML when useful.
+MD041 = false # SUMMARY.md and navigation pages need not start with H1.
+

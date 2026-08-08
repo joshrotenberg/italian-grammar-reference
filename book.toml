@@ -1,0 +1,29 @@
+[book]
+title = "Italian Grammar Reference"
+description = "A no-nonsense field manual for A2–C1 learners"
+authors = []
+language = "en"
+src = "src"
+
+[build]
+build-dir = "book"
+create-missing = false
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+site-url = "/italian-grammar-reference/"
+git-repository-url = "https://github.com/joshrotenberg/italian-grammar-reference"
+git-repository-icon = "fab-github"
+edit-url-template = "https://github.com/joshrotenberg/italian-grammar-reference/edit/main/{path}"
+no-section-label = true
+
+[output.html.search]
+enable = true
+limit-results = 30
+use-boolean-and = true
+boost-title = 2
+boost-hierarchy = 1
+boost-paragraph = 1
+expand = true
+heading-split-level = 3
