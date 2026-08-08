@@ -1,5 +1,8 @@
 # Italian Grammar Reference
 
+[Read the book online](https://joshrotenberg.com/italian-grammar-reference/)
+· [Deployment status](https://github.com/joshrotenberg/italian-grammar-reference/actions/workflows/pages.yml)
+
 A no-nonsense field manual for learners who know enough Italian to have
 forgotten some Italian.
 
@@ -25,3 +28,7 @@ mdbook-lint --config .mdbook-lint.toml
 The first edition is under active construction. The current chapters establish
 the editorial format and cover several high-frequency trouble spots; the
 roadmap lives in the book itself.
+
+Every push to `main` is built, tested, and published to GitHub Pages by the
+repository's Pages workflow. Pull requests run the same build and test steps
+without deploying.
