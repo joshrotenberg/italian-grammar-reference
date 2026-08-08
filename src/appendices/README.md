@@ -1,8 +1,7 @@
 # Appendices
 
-The appendices are optimized for fast retrieval rather than first explanation.
-Use the tables after reading the relevant reference page at least once.
+Use these tables for a quick reminder. The main chapters give fuller
+explanations and examples.
 
 - [Master tables](master-tables.md)
 - [Roadmap](roadmap.md)
-

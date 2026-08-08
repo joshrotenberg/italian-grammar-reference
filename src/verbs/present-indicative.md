@@ -99,5 +99,4 @@ Regular gerunds end in `-ando` for `-are` and `-endo` for `-ere/-ire`:
 - [Person, agreement, and address](../core/person-agreement-address.md)
 - [Essential present irregulars](essential-present-irregulars.md)
 - [The tense map](tense-map.md)
-- [The core preposition router](../prepositions/core-prepositions.md)
-
+- [Core prepositions](../prepositions/core-prepositions.md)

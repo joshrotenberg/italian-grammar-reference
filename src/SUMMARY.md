@@ -14,7 +14,7 @@
 - [Basic sentence operations](core/basic-sentence-operations.md)
 - [The sentence kernel](core/sentence-kernel.md)
 
-# Nouns and their companions
+# Nouns, articles, and adjectives
 
 - [Section map](nominals/README.md)
 - [Articles, gender, and number](nominals/articles-gender-number.md)
@@ -24,7 +24,7 @@
 # Prepositions
 
 - [Section map](prepositions/README.md)
-- [The core preposition router](prepositions/core-prepositions.md)
+- [Core prepositions](prepositions/core-prepositions.md)
 
 # Pronouns and clitics
 
@@ -46,7 +46,7 @@
 - [Section map](moods/README.md)
 - [The subjunctive decision](moods/subjunctive-decision.md)
 
-# Small words, large workload
+# `ci`, `ne`, and `si`
 
 - [Section map](small-words/README.md)
 - [`ci`, `ne`, and `si`](small-words/ci-ne-si.md)

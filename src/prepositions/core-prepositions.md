@@ -1,4 +1,4 @@
-# The core preposition router
+# Core prepositions
 
 ## 30-second version
 
@@ -7,7 +7,7 @@ its own pattern. `a`, `di`, `da`, `in`, and `su` combine with definite articles.
 `per`, `tra/fra`, and normally `con` remain separate. Learn a verb together with
 the preposition before its infinitive or complement.
 
-## First-pass router
+## Main uses
 
 | Core job | Frequent choice | Example |
 |---|---|---|
@@ -20,8 +20,8 @@ the preposition before its infinitive or complement.
 | Between/among, time until | `tra` / `fra` | `tra amici`; `fra due giorni` |
 | Company or instrument | `con` | `con Luca`; `con una chiave` |
 
-This is a router, not a word-for-word dictionary. `Pensare a`, `dipendere da`,
-and `avere bisogno di` are properties of constructions.
+These meanings are only a starting point. Constructions such as `pensare a`,
+`dipendere da`, and `avere bisogno di` require their own prepositions.
 
 ## Articulated prepositions
 
@@ -110,4 +110,3 @@ Spero che tu parta domani.              I hope you leave tomorrow.
 - [Articles, gender, and number](../nominals/articles-gender-number.md)
 - [`ci`, `ne`, and `si`](../small-words/ci-ne-si.md)
 - [The subjunctive decision](../moods/subjunctive-decision.md)
-

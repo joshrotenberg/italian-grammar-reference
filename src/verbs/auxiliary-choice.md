@@ -14,7 +14,7 @@ AVERE + past participle                 Ho mangiato.
 ESSERE + agreeing past participle       Siamo partiti. / Marta è partita.
 ```
 
-## Auxiliary router
+## Choosing the auxiliary
 
 | Question | Result | Example |
 |---|---|---|
@@ -94,4 +94,3 @@ auxiliary of the infinitive: `andare` → `essere`; `lavorare` → `avere`.
 - [The tense map](tense-map.md)
 - [Clitic forms and placement](../pronouns/clitic-placement.md)
 - [`ci`, `ne`, and `si`](../small-words/ci-ne-si.md)
-

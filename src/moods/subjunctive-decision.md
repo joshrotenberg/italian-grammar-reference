@@ -22,7 +22,7 @@ Spero di partire.                        I hope to leave.
 Spero che tu parta.                      I hope you leave.
 ```
 
-## Frame router
+## Common patterns
 
 | How the main clause frames the dependent clause | Usual mood | Example |
 |---|---|---|
@@ -106,6 +106,5 @@ first; then notice how register and region affect real usage.
 ## See also
 
 - [The tense map](../verbs/tense-map.md)
-- [The core preposition router](../prepositions/core-prepositions.md)
+- [Core prepositions](../prepositions/core-prepositions.md)
 - [The sentence kernel](../core/sentence-kernel.md)
-

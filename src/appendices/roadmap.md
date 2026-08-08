@@ -10,13 +10,13 @@ The current edition covers:
 - Person, address, basic sentence operations, and agreement.
 - Articles, noun morphology, adjective agreement, possessives, and
   demonstratives.
-- Regular present formation and the essential irregular present inventory.
+- Regular present forms and the most common irregular verbs.
 - *Passato prossimo* formation, auxiliary choice, and the core past-viewpoint
   contrast.
 - Core prepositions, pronoun placement and combinations, and the `piacere`
   pattern.
 
-## Intermediate system
+## Intermediate topics
 
 - Quantities, comparisons, indefinite forms, and the partitive.
 - Imperfect formation and a broader irregular-principal-parts index.
@@ -24,7 +24,7 @@ The current edition covers:
 - Relative clauses and connectors.
 - Passive, impersonal, reflexive, and causative constructions.
 
-## Advanced control
+## Advanced topics
 
 - Subjunctive sequence and register in depth.
 - Dislocation, topicalization, focus, and marked word order.
@@ -33,7 +33,7 @@ The current edition covers:
 - Formal writing versus neutral conversation.
 - Regional and colloquial forms labeled by context.
 
-## Reference layer
+## Reference material
 
 - Verb + preposition index.
 - Irregular principal-parts tables.

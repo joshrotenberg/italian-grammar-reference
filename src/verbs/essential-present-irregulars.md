@@ -112,5 +112,4 @@ for verbs you use often.
 
 - [Building the present indicative](present-indicative.md)
 - [Building the passato prossimo](passato-prossimo-formation.md)
-- [The core preposition router](../prepositions/core-prepositions.md)
-
+- [Core prepositions](../prepositions/core-prepositions.md)

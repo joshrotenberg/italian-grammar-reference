@@ -1,41 +1,36 @@
 # How to use this book
 
-Use the book in three modes: **foundation** when several basic systems need to
-be rebuilt, **lookup** when you are stuck, and **refresh** when one topic has
-gone fuzzy.
+## Review the basics
 
-## Foundation mode
+Follow the [A2 foundation path](a2-foundations.md). It starts with agreement and
+conjugation, then moves to tense choice and pronouns.
 
-Follow the [A2 foundation path](a2-foundations.md). It orders the core pages by
-dependency—agreement before conjugation, formation before tense choice—without
-turning the reference into a mandatory linear course.
-
-## Lookup mode
+## Look up a question
 
 1. Start at [Find it by symptom](diagnostic-index.md).
 2. Read the **30-second version** on the linked page.
 3. Use the decision table to choose a form.
 4. Check the contrasting examples.
-5. Follow a cross-link only if another rule controls the result.
+5. Follow a related link if you need another rule.
 
-## Refresh mode
+## Refresh one topic
 
 Read the 30-second version, cover the examples, and answer the refresh check
 from memory. If you can explain the contrasts aloud, move on. If not, read the
 decision table and common bugs once more.
 
-## How a reference page is shaped
+## What each page contains
 
 | Block | Purpose |
 |---|---|
-| 30-second version | Recover the operational rule. |
-| Signature | See the structure at a glance. |
-| Decision table | Route meaning to form. |
-| Examples | Compare choices in context. |
-| Common bugs | Catch attractive but wrong patterns. |
-| Exceptions worth remembering | Retain only useful irregularities. |
-| Refresh check | Test retrieval, not recognition. |
-| See also | Trace rules that interact. |
+| 30-second version | The short rule. |
+| Signature | The basic structure. |
+| Decision table | The main choices. |
+| Examples | Contrasts in context. |
+| Common bugs | Likely errors and corrections. |
+| Exceptions worth remembering | Useful exceptions. |
+| Refresh check | A short self-test. |
+| See also | Related topics. |
 
 ## Reading the notation
 

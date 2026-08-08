@@ -83,7 +83,7 @@
 
 ## Past viewpoint
 
-| Question | Default route |
+| Question | Usual tense |
 |---|---|
 | Already complete before another past point? | *trapassato prossimo* |
 | State, scene, habit, or action viewed in progress? | *imperfetto* |

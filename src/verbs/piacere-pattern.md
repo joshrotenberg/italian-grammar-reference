@@ -15,7 +15,7 @@ mi                     piace              il libro
 mi                     piacciono           i libri
 ```
 
-## Number router
+## Singular or plural
 
 | Liked subject | Verb | Example |
 |---|---|---|
@@ -110,4 +110,4 @@ Always identify the grammatical subject before choosing singular or plural.
 - [Person, agreement, and address](../core/person-agreement-address.md)
 - [Clitic forms and placement](../pronouns/clitic-placement.md)
 - [Building the passato prossimo](passato-prossimo-formation.md)
-- [The core preposition router](../prepositions/core-prepositions.md)
+- [Core prepositions](../prepositions/core-prepositions.md)

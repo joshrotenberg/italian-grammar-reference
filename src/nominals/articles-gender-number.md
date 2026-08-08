@@ -7,7 +7,7 @@ masculine noun, `lo/gli` appears before `s` + consonant and several marked
 initial sounds; `l'` appears before a vowel. Feminine singular uses `l'` before
 a vowel. Agreement follows grammatical gender, not the speaker's intuition.
 
-## Definite article router
+## Definite articles
 
 | Noun begins with | Masculine singular | Masculine plural | Feminine singular | Feminine plural |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ a vowel. Agreement follows grammatical gender, not the speaker's intuition.
 The special sound rule belongs to masculine articles. A feminine noun beginning
 with `s` + consonant still takes `la`: `la scuola`.
 
-## Indefinite article router
+## Indefinite articles
 
 | Noun begins with | Masculine | Feminine |
 |---|---|---|
@@ -87,6 +87,5 @@ chunks.
 
 ## See also
 
-- [The core preposition router](../prepositions/core-prepositions.md)
+- [Core prepositions](../prepositions/core-prepositions.md)
 - [Master tables](../appendices/master-tables.md)
-

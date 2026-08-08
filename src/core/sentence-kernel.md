@@ -61,7 +61,7 @@ is grammatical in a contrastive context, but heavy as a neutral default.
 | Attached clitic | infinitive, gerund, affirmative imperative | `vederlo`, `guardandolo`, `dimmi` |
 
 See [Clitic forms and placement](../pronouns/clitic-placement.md) for the full
-pronoun router.
+placement guide.
 
 ## Focus changes order
 
@@ -97,4 +97,3 @@ in speech.
 - [Clitic forms and placement](../pronouns/clitic-placement.md)
 - [Choosing the past auxiliary](../verbs/auxiliary-choice.md)
 - [`ci`, `ne`, and `si`](../small-words/ci-ne-si.md)
-

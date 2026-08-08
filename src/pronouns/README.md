@@ -1,8 +1,7 @@
 # Pronouns and clitics
 
-Italian distinguishes stressed pronouns that behave like full phrases from
-unstressed clitics that occupy a position around the verb. Many “pronoun
-mistakes” are really placement or combination mistakes.
+Italian has stressed pronouns and short unstressed pronouns called clitics.
+Clitics follow their own placement and combination rules.
 
 Current reference:
 

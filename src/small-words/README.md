@@ -1,8 +1,7 @@
-# Small words, large workload
+# `ci`, `ne`, and `si`
 
-Some of the shortest Italian forms carry several unrelated grammatical jobs.
-The cure is not a longer English translation; it is identifying the structure
-that each occurrence belongs to.
+These short words have several uses. Identify what each one replaces or what
+job it has in the sentence.
 
 Current reference:
 
@@ -10,4 +9,3 @@ Current reference:
 
 Planned additions include `ce`, `ecco`, discourse particles, intensifiers, and
 high-frequency connector contrasts.
-

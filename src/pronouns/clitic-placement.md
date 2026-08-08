@@ -28,7 +28,7 @@ Scrivo a Marco.       -> Gli scrivo.     I write to him.
 Modern standard Italian commonly uses `gli` for “to them.” Postverbal `loro`
 exists but is more formal: `Ho scritto loro`.
 
-## Placement router
+## Placement
 
 | Verb form | Placement | Example |
 |---|---|---|
@@ -111,4 +111,3 @@ speech. The third-person forms above are the essential productive pattern.
 - [The sentence kernel](../core/sentence-kernel.md)
 - [Choosing the past auxiliary](../verbs/auxiliary-choice.md)
 - [`ci`, `ne`, and `si`](../small-words/ci-ne-si.md)
-

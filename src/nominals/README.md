@@ -1,7 +1,7 @@
-# Nouns and their companions
+# Nouns, articles, and adjectives
 
-This section treats the noun phrase as a small agreement system: the noun has
-gender and number; articles and adjectives expose those features.
+Nouns have gender and number. Their articles and adjectives must agree with
+them.
 
 Current reference:
 

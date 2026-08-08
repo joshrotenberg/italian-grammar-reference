@@ -7,7 +7,7 @@ prossimo* to advance the sequence with bounded events, *imperfetto* to describe
 background, habit, state, or an event viewed in progress, and *trapassato
 prossimo* for something already completed before that past reference point.
 
-## The system at a glance
+## Main tenses
 
 | Viewpoint | Core tense | Typical job |
 |---|---|---|
@@ -19,7 +19,7 @@ prossimo* for something already completed before that past reference point.
 | Completed before a future point | `futuro anteriore` | `Avrò finito.` |
 | Hypothesis, politeness, future-in-the-past | `condizionale` | `Vorrei`; `Ha detto che sarebbe venuto.` |
 
-## Past-tense router
+## Choosing a past tense
 
 Ask these questions in order:
 
@@ -95,5 +95,4 @@ eight).
 
 - [Choosing the past auxiliary](auxiliary-choice.md)
 - [The subjunctive decision](../moods/subjunctive-decision.md)
-- [The core preposition router](../prepositions/core-prepositions.md)
-
+- [Core prepositions](../prepositions/core-prepositions.md)

@@ -28,7 +28,7 @@ Cerco le mie chiavi.                    I am looking for my keys.
 `Sua` agrees with `chiave`; it does not reveal whether the possessor is Marco or
 Giulia. Use context or `di lui` / `di lei` when the distinction matters.
 
-## Article router with possessives
+## Articles with possessives
 
 | Structure | Article? | Example |
 |---|---|---|
@@ -106,4 +106,3 @@ but most everyday Italian uses `questo` and `quello`.
 - [Articles, gender, and number](articles-gender-number.md)
 - [Adjective agreement and position](adjective-agreement-position.md)
 - [Person, agreement, and address](../core/person-agreement-address.md)
-

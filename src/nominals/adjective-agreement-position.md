@@ -7,7 +7,7 @@ descriptive adjectives follow the noun; putting a common adjective before the
 noun often makes it more subjective, expected, or figurative. Use noun +
 adjective as the dependable neutral default.
 
-## Agreement router
+## Agreement
 
 ### Four-ending adjectives
 
@@ -117,4 +117,3 @@ After the noun, use the ordinary agreeing forms: `un libro bello`, `libri belli`
 - [Articles, gender, and number](articles-gender-number.md)
 - [Possessives and demonstratives](possessives-demonstratives.md)
 - [Person, agreement, and address](../core/person-agreement-address.md)
-

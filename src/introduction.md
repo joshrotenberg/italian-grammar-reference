@@ -1,45 +1,29 @@
 # Italian Grammar Reference
 
-> A no-nonsense field manual for A2–C1 learners.
+> A compact grammar reference for A2–C1 learners.
 
-You do not need another course every time an old rule falls out of memory. You
-need a fast way to reconstruct the system.
+Use this book when you remember a grammar topic but need the rule again.
 
-This book is designed for that moment. It treats grammar like a technical
-reference: compact signatures, decision tables, contrasting examples, common
-failure modes, and links between interacting rules. You can enter through a
-topic or through the [problem you are trying to solve](diagnostic-index.md).
+Each chapter starts with a short rule, then gives tables, contrasting examples,
+common errors, and related topics. Browse by topic or start with the
+[problem you are trying to solve](diagnostic-index.md).
 
-## What this book is
+## Scope
 
-- A reference, not a sequence of lessons.
-- Detailed enough to explain a choice, compact enough to scan.
-- Focused on contemporary standard Italian, with register notes where speech
+- Focuses on contemporary standard Italian, with notes where speech
   and formal writing differ.
-- Written in English, with Italian terminology alongside it when useful.
-- Built around complete examples rather than isolated forms.
+- Explains grammar in English and includes Italian terminology when useful.
+- Uses complete Italian examples with natural English translations.
+- Covers common modern grammar rather than every rare literary form.
+- Notes regional variation when it affects everyday use.
 
-## What this book is not
+## Choosing a form
 
-- A phrasebook or vocabulary course.
-- A catalogue of every rare literary form.
-- A claim that Italian has no regional variation.
-- A replacement for listening, reading, conversation, or correction.
+Start with meaning and sentence structure. Some choices also depend on whether
+the context is formal or informal. For example, choose *imperfetto* by looking
+at the past event's role, not by matching one English translation. For `ci`,
+identify the phrase it replaces.
 
-## The central idea
-
-Most grammar problems are routing problems:
-
-```text
-meaning + structure + register -> form
-```
-
-Instead of memorizing *imperfetto* as a list of English translations, ask what
-job the past event is doing. Instead of memorizing `ci` as “there,” identify the
-phrase it replaces. The name of a form matters less than the decision that
-selects it.
-
-If you want to reconstruct the essentials first, follow the
-[A2 foundation path](a2-foundations.md). Otherwise start with
-[How to use this book](how-to-use.md), or jump straight to
+To review the essentials, follow the [A2 foundation path](a2-foundations.md).
+Otherwise read [How to use this book](how-to-use.md), or go straight to
 [Find it by symptom](diagnostic-index.md).

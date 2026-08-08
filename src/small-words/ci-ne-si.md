@@ -82,7 +82,7 @@ The repeated-looking forms represent different grammatical jobs.
 
 | Avoid | Prefer | Why |
 |---|---|---|
-| Translating every `ci` as “there” | Reconstruct its source phrase. | `Ci penso` means `penso a questo`. |
+| Translating every `ci` as “there” | Identify the phrase it replaces. | `Ci penso` means `penso a questo`. |
 | `*Ne compro.` for “I buy it” | `Lo compro.` | A plain direct object takes `lo`; `ne` needs a `di`/quantity relation. |
 | Dropping the quantity after `ne` | `Ne voglio due.` | `ne` replaces the counted noun, not the number. |
 | `*Si vende libri.` | `Si vendono libri.` | Passive `si` agrees with its plural patient. |
@@ -97,6 +97,5 @@ The repeated-looking forms represent different grammatical jobs.
 ## See also
 
 - [Clitic forms and placement](../pronouns/clitic-placement.md)
-- [The core preposition router](../prepositions/core-prepositions.md)
+- [Core prepositions](../prepositions/core-prepositions.md)
 - [Choosing the past auxiliary](../verbs/auxiliary-choice.md)
-

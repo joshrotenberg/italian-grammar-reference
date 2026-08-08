@@ -24,7 +24,7 @@ Parla inglese?                          Does he/she speak English?
 Non parla inglese.                      He/she doesn't speak English.
 ```
 
-## Question-word router
+## Question words
 
 | Needed information | Question form | Example |
 |---|---|---|
@@ -107,6 +107,5 @@ when mood and tense selection change inside subordinate clauses.
 
 - [Person, agreement, and address](person-agreement-address.md)
 - [The sentence kernel](sentence-kernel.md)
-- [The core preposition router](../prepositions/core-prepositions.md)
+- [Core prepositions](../prepositions/core-prepositions.md)
 - [The subjunctive decision](../moods/subjunctive-decision.md)
-

@@ -24,7 +24,7 @@ If several fundamentals feel uncertain at once, use the
 - `il`, `lo`, `l'`, or no article? See
   [Articles, gender, and number](nominals/articles-gender-number.md).
 - `a`, `di`, `da`, `in`, or `per`? See
-  [The core preposition router](prepositions/core-prepositions.md).
+  [Core prepositions](prepositions/core-prepositions.md).
 - Does the preposition combine with the article? See
   [Articulated prepositions](prepositions/core-prepositions.md#articulated-prepositions).
 - Does this verb take `a`, `di`, or a bare infinitive? See
@@ -65,7 +65,7 @@ If several fundamentals feel uncertain at once, use the
 ## “I know the pronoun, but not where it goes”
 
 - Before or attached to the verb? See
-  [Placement router](pronouns/clitic-placement.md#placement-router).
+  [Placement](pronouns/clitic-placement.md#placement).
 - Where does it go with a modal verb? See
   [Modal + infinitive](pronouns/clitic-placement.md#modal--infinitive).
 - How do two pronouns combine? See

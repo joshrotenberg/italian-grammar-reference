@@ -1,8 +1,7 @@
 # Mood
 
-Mood presents a proposition as an assertion, command, wish, evaluation,
-hypothesis, or reported stance. The subjunctive is not simply an “uncertain
-tense”; it marks the relationship between clauses.
+Mood covers statements, commands, wishes, judgments, and hypotheses. The
+subjunctive often depends on how the main clause presents the subordinate one.
 
 Current reference:
 
@@ -10,4 +9,3 @@ Current reference:
 
 Planned additions include the imperative, the conditional system, hypothetical
 periods, and infinitive-versus-finite-clause choices.
-

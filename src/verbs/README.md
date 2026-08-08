@@ -1,8 +1,7 @@
 # Verbs and time
 
-Tense is a viewpoint on an event, not merely a location on a timeline. This
-section starts with the choices learners make most often: how to frame the past
-and how to build compound tenses.
+This section covers present forms, compound tenses, and the main choices for
+talking about the past.
 
 Current references:
 

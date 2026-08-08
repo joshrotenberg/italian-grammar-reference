@@ -1,8 +1,7 @@
 # The sentence
 
-Italian word order is flexible, but not random. Start from a neutral sentence
-kernel, then treat departures from it as choices about focus, contrast, rhythm,
-or information structure.
+The usual word order is a useful starting point. Italian also moves words to
+show focus or contrast, especially in speech.
 
 Current reference:
 
