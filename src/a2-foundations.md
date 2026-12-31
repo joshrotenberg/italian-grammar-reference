@@ -15,7 +15,8 @@ the topic you need.
 | 6 | Form the regular present | [Building the present indicative](verbs/present-indicative.md) |
 | 7 | Review common irregular present forms | [Essential present irregulars](verbs/essential-present-irregulars.md) |
 | 8 | Form the *passato prossimo* | [Building the *passato prossimo*](verbs/passato-prossimo-formation.md) |
-| 9 | Use `piacere` | [The *piacere* pattern](verbs/piacere-pattern.md) |
+| 9 | Form the *imperfetto* | [Building the *imperfetto*](verbs/imperfetto-formation.md) |
+| 10 | Use `piacere` | [The *piacere* pattern](verbs/piacere-pattern.md) |
 
 After these pages, continue with [The tense map](verbs/tense-map.md),
 [Core prepositions](prepositions/core-prepositions.md), and

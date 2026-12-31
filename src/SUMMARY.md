@@ -37,6 +37,7 @@
 - [Building the present indicative](verbs/present-indicative.md)
 - [Essential present irregulars](verbs/essential-present-irregulars.md)
 - [Building the passato prossimo](verbs/passato-prossimo-formation.md)
+- [Building the imperfetto](verbs/imperfetto-formation.md)
 - [The tense map](verbs/tense-map.md)
 - [Choosing the past auxiliary](verbs/auxiliary-choice.md)
 - [The piacere pattern](verbs/piacere-pattern.md)
@@ -50,6 +51,13 @@
 
 - [Section map](small-words/README.md)
 - [`ci`, `ne`, and `si`](small-words/ci-ne-si.md)
+
+# CILS B1 Cittadinanza
+
+- [Section map](cils-b1/README.md)
+- [Exam forms at a glance](cils-b1/exam-forms.md)
+- [Writing the email](cils-b1/writing.md)
+- [The oral exam](cils-b1/speaking.md)
 
 # Appendices
 

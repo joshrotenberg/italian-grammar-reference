@@ -10,6 +10,9 @@ Use it for questions that recur from A2 onward: how agreement works,
 which past tense fits, where a pronoun goes, whether a verb takes `a` or `di`,
 what `ne` replaces, and why a subordinate clause needs the subjunctive.
 
+A [CILS B1 Cittadinanza section](src/cils-b1/README.md) maps the exam syllabus to
+the chapters and adds writing and speaking practice.
+
 ## Read locally
 
 ```sh

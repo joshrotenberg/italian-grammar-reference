@@ -111,6 +111,7 @@ Object clitics precede the auxiliary: `L'ho visto`; `Non gli ho parlato`.
 ## See also
 
 - [The tense map](tense-map.md)
+- [Building the *imperfetto*](imperfetto-formation.md)
 - [Choosing the past auxiliary](auxiliary-choice.md)
 - [Clitic forms and placement](../pronouns/clitic-placement.md)
 - [Essential present irregulars](essential-present-irregulars.md)

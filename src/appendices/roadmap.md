@@ -13,15 +13,19 @@ The current edition covers:
 - Regular present forms and the most common irregular verbs.
 - *Passato prossimo* formation, auxiliary choice, and the core past-viewpoint
   contrast.
+- *Imperfetto* formation.
 - Core prepositions, pronoun placement and combinations, and the `piacere`
   pattern.
+- A CILS B1 Cittadinanza section with short tables for the conditional,
+  imperative, comparisons, and relative pronouns.
 
 ## Intermediate topics
 
 - Quantities, comparisons, indefinite forms, and the partitive.
-- Imperfect formation and a broader irregular-principal-parts index.
-- Future, conditional, imperative, and hypothetical periods.
-- Relative clauses and connectors.
+- A broader irregular-principal-parts index.
+- Full chapters for the future, conditional, imperative, and hypothetical
+  periods.
+- Relative clauses and connectors in depth.
 - Passive, impersonal, reflexive, and causative constructions.
 
 ## Advanced topics
