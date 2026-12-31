@@ -26,7 +26,9 @@ ESSERE + agreeing past participle       Siamo partiti. / Marta è partita.
 
 Common `essere` families include arrival/departure (`arrivare`, `partire`,
 `venire`, `andare`), remaining and becoming (`rimanere`, `restare`, `diventare`),
-and life events (`nascere`, `morire`). This is a memory aid, not a complete rule.
+and life events (`nascere`, `morire`). `Essere` and `stare` themselves take
+`essere`, as do `piacere`, `succedere`, `costare`, and `bastare`. This is a
+memory aid, not a complete rule.
 
 Many intransitive activities use `avere`: `ho lavorato`, `ho dormito`, `ho
 viaggiato`, `ho camminato`.
@@ -77,10 +79,11 @@ See [Clitic forms and placement](../pronouns/clitic-placement.md) for placement.
 
 ## Exceptions worth remembering
 
-Auxiliary choice with modal verbs and an infinitive can interact with clitic
-placement and usage. Treat that as an advanced construction rather than
-applying a slogan mechanically. The dependable first step is to know the
-auxiliary of the infinitive: `andare` → `essere`; `lavorare` → `avere`.
+A modal verb followed by an infinitive normally takes the infinitive's
+auxiliary: `Ho dovuto lavorare`, but `Sono dovuto/a partire`. `Avere` is also
+widely used with `essere` infinitives (`Ho dovuto partire`), especially in
+speech. If a clitic is attached to the infinitive of a reflexive verb, use
+`avere`: `Mi sono dovuto alzare`, but `Ho dovuto alzarmi`.
 
 ## Refresh check
 

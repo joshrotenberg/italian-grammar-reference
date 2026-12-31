@@ -34,8 +34,8 @@ Spero che tu parta.                      I hope you leave.
 | Known/asserted fact | indicative | `So che funziona.` |
 | Perception reported as fact | indicative | `Vedo che sei stanco.` |
 
-Negation can change the frame: `So che è vero` asserts knowledge; `Non credo che
-sia vero` withholds commitment.
+Negation can change the frame: `Sono sicuro che è vero` asserts a fact; `Non
+sono sicuro che sia vero` withholds commitment.
 
 ## Beyond opinion verbs
 

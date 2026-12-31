@@ -99,7 +99,7 @@ for verbs you use often.
 | `*Noi faciamo.` | `Facciamo.` | `fare` has `facciamo` with `cc`. |
 | `*Loro potono.` | `Possono.` | `potere` changes stem and doubles `s`. |
 | `*Venghi domani?` | `Vieni domani?` | `tu` of `venire` is `vieni`. |
-| `*Conosco la risposta.` as neutral “I know the answer” | `So la risposta.` | Facts use `sapere`; familiarity uses `conoscere`. |
+| `*So Marta.` | `Conosco Marta.` | People and places take `conoscere`; facts and skills take `sapere`. |
 
 ## Refresh check
 
@@ -111,5 +111,6 @@ for verbs you use often.
 ## See also
 
 - [Building the present indicative](present-indicative.md)
-- [Building the passato prossimo](passato-prossimo-formation.md)
+- [Building the *imperfetto*](imperfetto-formation.md)
+- [Building the *passato prossimo*](passato-prossimo-formation.md)
 - [Core prepositions](../prepositions/core-prepositions.md)

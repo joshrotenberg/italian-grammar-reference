@@ -19,6 +19,7 @@ the preposition before its infinitive or complement.
 | Surface or topic | `su` | `sul tavolo`; `un libro su Venezia` |
 | Between/among, time until | `tra` / `fra` | `tra amici`; `fra due giorni` |
 | Company or instrument | `con` | `con Luca`; `con una chiave` |
+| Means of transport | `in`; `a` for `piedi` | `in treno`, `in macchina`; `a piedi` |
 
 These meanings are only a starting point. Constructions such as `pensare a`,
 `dipendere da`, and `avere bisogno di` require their own prepositions.

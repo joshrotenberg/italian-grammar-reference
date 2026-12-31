@@ -3,7 +3,8 @@
 ## 30-second version
 
 Remove `-are`, `-ere`, or `-ire` from the infinitive and add the ending for the
-subject. All three regular classes share `-o` for `io` and `-iamo` for `noi`.
+subject. All three regular classes share `-o` for `io`, `-i` for `tu`, and `-iamo` for
+`noi`.
 Some `-ire` verbs insert `-isc-` in four forms. High-frequency irregular verbs
 must be retrieved as patterns rather than forced through the regular table.
 
@@ -83,13 +84,13 @@ Regular gerunds end in `-ando` for `-are` and `-endo` for `-ere/-ire`:
 |---|---|---|
 | `*Io parlare italiano.` | `Parlo italiano.` | A finite clause needs the conjugated form. |
 | `*Noi parlano.` | `Noi parliamo.` | `noi` selects `-iamo`. |
-| `*Finimo alle sei.` | `Finiamo alle sei.` | `noi/voi` do not insert `-isc-`. |
+| `*Finisciamo alle sei.` | `Finiamo alle sei.` | `noi/voi` do not insert `-isc-`. |
 | `*Cerci lavoro.` | `Cerchi lavoro.` | `h` preserves the hard sound. |
 | Using `stare + gerundio` for every English progressive | Use the simple present unless ongoingness is relevant. | Italian divides the territory differently. |
 
 ## Refresh check
 
-1. What two endings are shared by all three regular classes?
+1. Which three endings are shared by all three regular classes?
 2. Conjugate `partire` for `tu`, `noi`, and `loro`.
 3. Conjugate `preferire` for the same three persons.
 4. Why does `cercare` produce `cerchi`?

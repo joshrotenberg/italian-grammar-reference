@@ -101,6 +101,24 @@ present of avere/essere + past participle
 | `avere` | participle normally invariant | `Marta ha lavorato`; `loro hanno lavorato` |
 | `essere` | participle agrees with subject | `Marta è partita`; `loro sono partiti/e` |
 
+## *Imperfetto* endings
+
+```text
+infinitive minus -re + vo, vi, va, vamo, vate, vano
+```
+
+| Verb | Forms |
+|---|---|
+| `essere` | `ero`, `eri`, `era`, `eravamo`, `eravate`, `erano` |
+| `fare`, `dire`, `bere` | `facevo`, `dicevo`, `bevevo` + regular endings |
+
+## Present conditional endings
+
+```text
+-ei, -esti, -ebbe, -emmo, -este, -ebbero
+parlerei     prenderei     dormirei     vorrei     potrei     dovrei
+```
+
 ## Compound-past auxiliary
 
 | Construction | Default auxiliary |

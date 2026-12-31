@@ -49,7 +49,11 @@ If several fundamentals feel uncertain at once, use the
 ## “I cannot choose the verb form”
 
 - How do I build the *passato prossimo* at all? See
-  [Building the passato prossimo](verbs/passato-prossimo-formation.md).
+  [Building the *passato prossimo*](verbs/passato-prossimo-formation.md).
+- What are the *imperfetto* endings? See
+  [Building the *imperfetto*](verbs/imperfetto-formation.md).
+- How do I make a polite request with `vorrei` or `potrebbe`? See
+  [Condizionale](cils-b1/exam-forms.md#condizionale).
 - Completed event or background? See [The tense map](verbs/tense-map.md).
 - `avere` or `essere` in the compound past? See
   [Choosing the past auxiliary](verbs/auxiliary-choice.md).
@@ -72,6 +76,15 @@ If several fundamentals feel uncertain at once, use the
   [Two clitics](pronouns/clitic-placement.md#two-clitics).
 - Is `si` reflexive, impersonal, or passive? See
   [Three systems called `si`](small-words/ci-ne-si.md#three-systems-called-si).
+
+## “I am preparing for the B1 citizenship exam”
+
+- What is on the exam, and which chapters matter? See
+  [CILS B1 Cittadinanza](cils-b1/README.md).
+- How do I structure the email? See [Writing the email](cils-b1/writing.md).
+- What happens in the oral exam? See [The oral exam](cils-b1/speaking.md).
+- `di` or `che` in a comparison? `che` or `cui`? See
+  [Exam forms at a glance](cils-b1/exam-forms.md).
 
 ## “I just need the shape again”
 
