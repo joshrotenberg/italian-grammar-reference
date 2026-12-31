@@ -104,7 +104,7 @@ speech. The third-person forms above are the essential productive pattern.
 1. Replace `Marta` in `Conosco Marta` and `Scrivo a Marta`.
 2. Give both placements for “I want to buy it.”
 3. Combine `ti + lo` and `gli + la`.
-4. Correct `*Non lo fare` only if correction is necessary.
+4. Is `Non lo fare!` correct? Give the other accepted order.
 
 ## See also
 

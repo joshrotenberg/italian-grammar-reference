@@ -30,9 +30,13 @@ lei`, not locative `ci` when the person is the intended focus.
 | `Ho bisogno di tempo.` | `Ne ho bisogno.` | I need it. |
 | `Vuoi del pane?` | `Ne vuoi?` | Do you want some? |
 | `Compro due mele.` | `Ne compro due.` | I'll buy two of them. |
+| `Esco dall'ufficio alle sei.` | `Ne esco alle sei.` | I leave (from there) at six. |
 
 With a quantity, the quantity remains: `ne ho tre`, `ne voglio un po'`, `non ne
 ho nessuno`.
+
+In a compound tense, the participle agrees with the noun `ne` replaces: `Ne ho
+comprate due` (`mele`); `Ne ho letti tre` (`libri`).
 
 Do not use `ne` for an ordinary direct object merely because English says “it”:
 
@@ -46,7 +50,7 @@ Parli del film? — Sì, ne parlo.          Are you talking about the film? — 
 | System | Test | Example |
 |---|---|---|
 | Reflexive | subject acts on itself | `Marta si veste.` — Marta gets dressed. |
-| Reciprocal | plural subjects act on each other | `Ci scriviamo spesso.` — We write to each other often. |
+| Reciprocal | plural subjects act on each other | `Si scrivono spesso.` — They write to each other often. |
 | Impersonal | generic people/one; verb usually 3rd singular | `Qui si mangia bene.` — People eat well here. |
 | Passive `si` | patient noun controls agreement | `Si vendono libri.` — Books are sold. |
 

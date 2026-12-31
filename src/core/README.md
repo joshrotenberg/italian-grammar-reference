@@ -12,5 +12,5 @@ Current reference:
 - [The sentence kernel](sentence-kernel.md): neutral order, omitted subjects,
   negation, questions, and the major placement zones.
 
-Planned additions include adjective position, topicalization, dislocation, and
-the information structure of spoken Italian.
+Planned additions include topicalization, dislocation, and the information
+structure of spoken Italian.

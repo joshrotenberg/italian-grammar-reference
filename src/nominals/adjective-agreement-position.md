@@ -84,8 +84,8 @@ Before a noun, `bello` patterns much like the definite article:
 | feminine, vowel | `una bell'idea` | `belle idee` |
 
 After the noun, use the ordinary agreeing forms: `un libro bello`, `libri belli`.
-`buono` also has frequent shortened pre-noun forms such as `un buon libro` and
-`una buona idea`.
+Before a singular noun, `buono` follows the pattern of `uno`: `un buon libro`,
+`un buono studente`, `una buona cena`, `una buon'idea` (also `una buona idea`).
 
 ## Spelling alerts
 
